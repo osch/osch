@@ -18,6 +18,7 @@
  * [lua-auproc](https://github.com/osch/lua-auproc) - Simple audio processor objects for [Lua]
  
 ### Miscellaneous
+ * [adobe-courier-otb](https://github.com/osch/adobe-courier-otb)  ✨ 𝗡𝗘𝗪 ✨   - OpenType Bitmap (OTB) packaging of the classic Adobe Courier X11 bitmap font
  * [lrexrepl](https://github.com/osch/lrexrepl) - Commandline tool: Search & Replace in multiple files using [Lua] and Regular Expressions
  * [lua-nocurses](https://github.com/osch/lua-nocurses) - A terminal screen manipulation library for [Lua]
  * [lua-capis](https://github.com/lua-capis) - C-APIs for native [Lua] module interoperability
