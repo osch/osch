@@ -24,6 +24,7 @@
  * [lua-capis](https://github.com/lua-capis) - C-APIs for native [Lua] module interoperability
  * [lua-carray](https://github.com/osch/lua-carray) - Lua arrays for primitive numeric C data types
  * [lua-lfft](https://github.com/osch/lua-lfft) - Fast Fourier Transformation for Lua
+ * [lua-sha2](https://github.com/osch/lua-sha2) - Lua binding for SHA-256, SHA-384 and SHA-512 digests plus generic HMAC
  * [LucED](https://github.com/osch/luced) - The Lucid Editor - a fast & lightweight text editor for [X11]
 
 [Lua]:     https://www.lua.org/
