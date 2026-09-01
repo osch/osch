@@ -7,7 +7,7 @@
 ### Lua GUI
  * [lua-lpugl](https://github.com/osch/lua-lpugl) - A minimal [Lua]-API for building GUIs using Cairo or OpenGL
  * [lua-lwtk](https://github.com/osch/lua-lwtk) - Implement cross platform GUI widgets in pure [Lua] on top of [LPugl] or [LÖVE] 2D game engine.
- * [lua-lqtk](https://github.com/osch/lua-lqtk)  ✨ 𝗡𝗘𝗪 ✨   - A Lua binding for [Qt 6]
+ * [lua-lqtk](https://github.com/osch/lua-lqtk)  - A Lua binding for [Qt 6]
  
 ### Lua Audio
  * [LDPF](https://github.com/LDPF/LDPF) - Implement Lua-GUIs for audio plugins using the [DISTRHO] Plugin Framework
@@ -18,13 +18,14 @@
  * [lua-auproc](https://github.com/osch/lua-auproc) - Simple audio processor objects for [Lua]
  
 ### Miscellaneous
- * [adobe-courier-otb](https://github.com/osch/adobe-courier-otb)  ✨ 𝗡𝗘𝗪 ✨   - OpenType Bitmap (OTB) packaging of the classic Adobe Courier X11 bitmap font
+ * [BlitzView](https://github.com/blitzview-org/blitzview)  ✨ 𝗡𝗘𝗪 ✨   - A directory orientated fast image browser with metadata support
+ * [adobe-courier-otb](https://github.com/osch/adobe-courier-otb) - OpenType Bitmap (OTB) packaging of the classic Adobe Courier X11 bitmap font
  * [lrexrepl](https://github.com/osch/lrexrepl) - Commandline tool: Search & Replace in multiple files using [Lua] and Regular Expressions
  * [lua-nocurses](https://github.com/osch/lua-nocurses) - A terminal screen manipulation library for [Lua]
  * [lua-capis](https://github.com/lua-capis) - C-APIs for native [Lua] module interoperability
  * [lua-carray](https://github.com/osch/lua-carray) - Lua arrays for primitive numeric C data types
  * [lua-lfft](https://github.com/osch/lua-lfft) - Fast Fourier Transformation for Lua
- * [lua-sha2](https://github.com/osch/lua-sha2) - Lua binding for SHA-256, SHA-384 and SHA-512 digests plus generic HMAC
+ * [lua-sha2](https://github.com/osch/lua-sha2) - SHA-256/384/512 hashing for Lua, plus HMAC
  * [LucED](https://github.com/osch/luced) - The Lucid Editor - a fast & lightweight text editor for [X11]
 
 [Lua]:     https://www.lua.org/
