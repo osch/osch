@@ -19,6 +19,8 @@
  
 ### Miscellaneous
  * [BlitzView](https://github.com/blitzview-org/blitzview)  ✨ 𝗡𝗘𝗪 ✨   - A directory orientated fast image browser with metadata support
+ * [lexiftool](https://github.com/blitzview-org/lexiftool)  ✨ 𝗡𝗘𝗪 ✨   - Lua port of [ExifTool]
+ * [exiflite](https://github.com/blitzview-org/exiflite)    ✨ 𝗡𝗘𝗪 ✨   - Plain C parser for an [ExifTool] metadata subset
  * [adobe-courier-otb](https://github.com/osch/adobe-courier-otb) - OpenType Bitmap (OTB) packaging of the classic Adobe Courier X11 bitmap font
  * [lrexrepl](https://github.com/osch/lrexrepl) - Commandline tool: Search & Replace in multiple files using [Lua] and Regular Expressions
  * [lua-nocurses](https://github.com/osch/lua-nocurses) - A terminal screen manipulation library for [Lua]
@@ -28,13 +30,14 @@
  * [lua-sha2](https://github.com/osch/lua-sha2) - SHA-256/384/512 hashing for Lua, plus HMAC
  * [LucED](https://github.com/osch/luced) - The Lucid Editor - a fast & lightweight text editor for [X11]
 
-[Lua]:     https://www.lua.org/
-[LÖVE]:    https://love2d.org/
-[DISTRHO]: https://github.com/DISTRHO/DPF
-[JACK]:    https://jackaudio.org/
-[RtAudio]: https://github.com/thestk/rtaudio
-[RtMidi]:  https://github.com/thestk/rtmidi
-[X11]:     https://en.wikipedia.org/wiki/X_Window_System
-[LPugl]:   https://github.com/osch/lua-lpugl
-[LDPF]:    https://github.com/LDPF/LDPF
-[Qt 6]:    https://doc.qt.io/qt-6
+[Lua]:      https://www.lua.org/
+[LÖVE]:     https://love2d.org/
+[DISTRHO]:  https://github.com/DISTRHO/DPF
+[JACK]:     https://jackaudio.org/
+[RtAudio]:  https://github.com/thestk/rtaudio
+[RtMidi]:   https://github.com/thestk/rtmidi
+[X11]:      https://en.wikipedia.org/wiki/X_Window_System
+[LPugl]:    https://github.com/osch/lua-lpugl
+[LDPF]:     https://github.com/LDPF/LDPF
+[Qt 6]:     https://doc.qt.io/qt-6
+[ExifTool]: https://exiftool.org/
