@@ -22,6 +22,7 @@
  * [lexiftool](https://github.com/blitzview-org/lexiftool)  ✨ 𝗡𝗘𝗪 ✨   - Lua port of [ExifTool]
  * [exiflite](https://github.com/blitzview-org/exiflite)    ✨ 𝗡𝗘𝗪 ✨   - Plain C parser for an [ExifTool] metadata subset
  * [adobe-courier-otb](https://github.com/osch/adobe-courier-otb) - OpenType Bitmap (OTB) packaging of the classic Adobe Courier X11 bitmap font
+ * [adobe-courier-ttf](https://github.com/osch/adobe-courier-ttf) - Adobe Courier X11 bitmap font as pixel-exact outline TrueType (TTF), primarily for Windows
  * [lrexrepl](https://github.com/osch/lrexrepl) - Commandline tool: Search & Replace in multiple files using [Lua] and Regular Expressions
  * [lua-nocurses](https://github.com/osch/lua-nocurses) - A terminal screen manipulation library for [Lua]
  * [lua-capis](https://github.com/lua-capis) - C-APIs for native [Lua] module interoperability
